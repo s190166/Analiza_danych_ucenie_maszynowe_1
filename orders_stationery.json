@@ -1,0 +1,13 @@
+{ “metadata”: { “source”: “stationery_orders_api”, “version”: “1.0”,
+“timestamp”: “2025-01-15T10:00:00Z” }, “users”: [ { “user_id”: 1,
+“name”: “Kasia”, “orders”: [ { “order_id”: 201, “items”: [ “długopis
+żelowy”, “notes A5” ], “total”: 18.5 }, { “order_id”: 202, “items”: [
+“bloczek karteczek samoprzylepnych” ], “total”: 7.0 } ] }, { “user_id”:
+2, “name”: “Marek”, “orders”: [ { “order_id”: 203, “items”: [ “papier
+ksero”, “zakreślacz” ], “total”: 29.9 } ] }, { “user_id”: 3, “name”:
+“Ola”, “orders”: [ { “order_id”: 204, “items”: [ “linijka 30 cm”, “klej
+w sztyfcie”, “teczka plastikowa” ], “total”: 21.0 } ] } ], “order_info”:
+[ { “order_id”: 201, “shop”: “Papierniczy_ABC”, “date”: “2025-01-01” },
+{ “order_id”: 202, “shop”: “Piśmienniczy_Express”, “date”: “2025-01-03”
+}, { “order_id”: 203, “shop”: “Papierniczy_ABC”, “date”: “2025-01-07” },
+{ “order_id”: 204, “shop”: “BiuroPlus”, “date”: “2025-01-10” } ] }

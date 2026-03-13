@@ -1,0 +1,78 @@
+{
+    "company": "TechNova",
+    "departments": [
+        {
+            "name": "Engineering",
+            "budget": 1200000,
+            "teams": [
+                {
+                    "team_name": "Backend",
+                    "members": [
+                        {
+                            "id": 1,
+                            "name": "Alice",
+                            "skills": [
+                                "Python",
+                                "Django"
+                            ],
+                            "salary": 95000
+                        },
+                        {
+                            "id": 2,
+                            "name": "Bob",
+                            "skills": [
+                                "Go",
+                                "Kubernetes"
+                            ],
+                            "salary": 98000
+                        }
+                    ]
+                },
+                {
+                    "team_name": "Frontend",
+                    "members": [
+                        {
+                            "id": 3,
+                            "name": "Charlie",
+                            "skills": [
+                                "React",
+                                "TypeScript"
+                            ],
+                            "salary": 92000
+                        },
+                        {
+                            "id": 4,
+                            "name": "Diana",
+                            "skills": [
+                                "Vue",
+                                "CSS"
+                            ],
+                            "salary": 90000
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Marketing",
+            "budget": 500000,
+            "teams": [
+                {
+                    "team_name": "Digital",
+                    "members": [
+                        {
+                            "id": 5,
+                            "name": "Eve",
+                            "skills": [
+                                "SEO",
+                                "Analytics"
+                            ],
+                            "salary": 70000
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "founded": 2010
+}

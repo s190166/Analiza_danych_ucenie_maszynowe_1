@@ -1,0 +1,61 @@
+{
+    "metadata": {
+        "source": "orders_api",
+        "version": "1.0",
+        "timestamp": "2024-02-01T12:30:00Z"
+    },
+    "users": [
+        {
+            "user_id": 1,
+            "name": "Adam",
+            "orders": [
+                {
+                    "order_id": 101,
+                    "items": [
+                        "jabłko",
+                        "banan"
+                    ],
+                    "total": 25.5
+                },
+                {
+                    "order_id": 102,
+                    "items": [
+                        "gruszka"
+                    ],
+                    "total": 10.0
+                }
+            ]
+        },
+        {
+            "user_id": 2,
+            "name": "Ewa",
+            "orders": [
+                {
+                    "order_id": 103,
+                    "items": [
+                        "czekolada",
+                        "kawa"
+                    ],
+                    "total": 32.0
+                }
+            ]
+        }
+    ],
+    "order_info": [
+        {
+            "order_id": 101,
+            "shop": "sklep_A",
+            "date": "2024-01-01"
+        },
+        {
+            "order_id": 102,
+            "shop": "sklep_B",
+            "date": "2024-01-05"
+        },
+        {
+            "order_id": 103,
+            "shop": "sklep_A",
+            "date": "2024-01-08"
+        }
+    ]
+}
